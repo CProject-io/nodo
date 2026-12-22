@@ -68,4 +68,4 @@ The node architecture proposed by C-Project integrates renewable energy generati
 
 ---
 
-The next step is to test these ideas with a working prototype. See the experiments (in Spanish): [solar panel validator](experiments/validador-curva-iv/README.md) and [cost of a fake node](experiments/economia-nodo-falso/README.md).
+The next step is to test these ideas with a working prototype. See the experiments (in Spanish): [solar panel validator](experiments/validador-curva-iv/README.md), [cost of a fake node](experiments/economia-nodo-falso/README.md) and [who would pay for the services](experiments/demanda-servicios/README.md).
