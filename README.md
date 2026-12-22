@@ -1,8 +1,10 @@
 # C-Project Nodes
 
+> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+
 ## 1. Introduction
 
-In traditional blockchains, block generation required enormous energy consumption, leading to high costs and significant environmental impact. In C-Project, we have redefined this paradigm: our nodes not only validate transactions but also act as renewable energy generators. By using low-power devices (such as Raspberry Pi or NVIDIA Jetson) directly connected to self-managed energy generators (solar panels, wind turbines, or hydroelectric systems), our nodes are autonomous and actively contribute to the network’s self-sustainability. Moreover, the network creates its own internal economy to finance the maintenance, development, and future expansion of the entire ecosystem.
+In traditional blockchains, block generation required enormous energy consumption, leading to high costs and significant environmental impact. C-Project explores a different approach: nodes designed to validate transactions and also generate renewable energy. By using low-power devices (such as Raspberry Pi or NVIDIA Jetson) directly connected to self-managed energy generators (solar panels, wind turbines, or hydroelectric systems), the nodes are intended to be autonomous and contribute to the network’s self-sustainability. The network is also intended to create its own internal economy to finance the maintenance, development, and future expansion of the entire ecosystem.
 
 ## 2. Node Architecture
 
@@ -29,8 +31,8 @@ The architecture of our nodes is built upon two fundamental pillars: hardware (e
 ### 2.2. Software and Functionalities
 
 - **Substrate-Based Node Client:**
-  - Our software is a fork of Substrate, customized to incorporate the **Proof of Generation (PoG)** consensus mechanism.
-  - Specific modules (pallets) are developed for energy auditing, reward distribution, and governance.
+  - The software is planned as a fork of Substrate, customized to incorporate the **Proof of Generation (PoG)** consensus mechanism.
+  - Specific modules (pallets) are planned for energy auditing, reward distribution, and governance.
 
 - **Consensus and Validation Mechanism:**
   - **Transaction Aggregation:** A node or a set of nodes can collect and validate transactions, integrating them into proposed blocks.
@@ -62,8 +64,8 @@ The architecture of our nodes is built upon two fundamental pillars: hardware (e
 
 ## 4. Conclusion
 
-The architecture of the nodes in C-Project represents a paradigm shift in blockchain design. By integrating renewable energy generation with transaction validation and automatic block creation, our nodes ensure network operability, security, and sustainability. This model not only generates an internal economy to finance maintenance and development but also paves the way for future expansions in storage, computation, and interconnection, establishing C-Project as a comprehensive and eco-friendly alternative to traditional blockchains.
+The node architecture proposed by C-Project integrates renewable energy generation with transaction validation and automatic block creation. The goal is an internal economy that finances maintenance and development, with possible future expansion into storage, computation, and interconnection.
 
 ---
 
-With this architecture, C-Project is positioned as a 100% self-sustaining network that incentivizes clean energy generation, offers scalable infrastructure, and promotes decentralization at multiple levels.
+The next step is to test these ideas with a working prototype.
