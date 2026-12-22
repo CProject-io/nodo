@@ -1,5 +1,7 @@
 # Experimento 1: ¿se puede distinguir un panel solar de una fuente?
 
+*[English version](README.en.md)*
+
 **Estado:** diseño y software de prueba. No hay hardware construido ni mediciones reales. Los únicos resultados son de simulaciones.
 
 ## 1. Qué queremos averiguar

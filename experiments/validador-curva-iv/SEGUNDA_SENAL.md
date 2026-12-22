@@ -1,5 +1,7 @@
 # Experimento 2: comparar el panel con la luz real
 
+*[English version](SECOND_SIGNAL.en.md)*
+
 > **English summary:** design for a second validation signal. It compares changes in panel current with an independent light reference. In simulation it stops fixed supplies, but it needs a reference within about 50 to 200 m, says nothing under steady light, and does not stop an attacker who copies the local light in real time. Nothing has been built or measured.
 
 **Estado:** diseño. No hay nada construido ni medido. Los resultados son de una simulación con nubes inventadas.

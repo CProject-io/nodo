@@ -1,5 +1,7 @@
 # Experimento 1 del validador: guía de uso
 
+*[English version](README.en.md)*
+
 > **English summary:** test software for a low-cost I-V curve tracer (ESP32 + INA226) that checks whether a power source behaves like a solar panel. Tested only against simulated hardware. A current source with a diode string still passes as a panel, so this is a first filter, not proof of solar generation.
 
 El qué y el porqué están en [DISENO.md](DISENO.md). Acá está el cómo.

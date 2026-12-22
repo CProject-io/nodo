@@ -2,6 +2,15 @@
 
 > **Status: design proposal.** No node hardware or node software has been built yet; this document describes what we intend to build. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
+## Start here
+
+We want to build open, solar-powered nodes that anyone can assemble and that sustain a shared network. Our first idea was to reward nodes for the energy they generate. We simulated it and found that **generation is easy to fake**, so we changed the design.
+
+- **[See the experiments and results](experiments/README.md).** You can run them in under two minutes, with no hardware.
+- **[Help us](CONTRIBUTING.md).** We need people who know electronics, solar energy, Python or distributed systems.
+
+The rest of this page describes the proposed node.
+
 ## 1. Introduction
 
 In traditional blockchains, block generation required enormous energy consumption, leading to high costs and significant environmental impact. C-Project explores a different approach: open-source physical nodes that generate their own renewable energy and run a dedicated operating system, which makes each one a node of C-Project's own blockchain. By using low-power devices (such as Raspberry Pi or NVIDIA Jetson) directly connected to self-managed energy generators (solar panels, wind turbines, or hydroelectric systems), the nodes are intended to be autonomous and contribute to the network’s self-sustainability. The network is also intended to create its own internal economy to finance the maintenance, development, and future expansion of the entire ecosystem.
@@ -68,4 +77,4 @@ The node architecture proposed by C-Project integrates renewable energy generati
 
 ---
 
-The next step is to test these ideas with a working prototype. See the experiments (in Spanish): [solar panel validator](experiments/validador-curva-iv/README.md), [cost of a fake node](experiments/economia-nodo-falso/README.md) and [who would pay for the services](experiments/demanda-servicios/README.md).
+The next step is to test these ideas with a working prototype. See the [experiments](experiments/README.md) and [how to help](CONTRIBUTING.md).
