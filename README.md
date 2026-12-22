@@ -1,10 +1,10 @@
 # C-Project Nodes
 
-> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+> **Status: design proposal.** No hardware or software has been built yet; this document describes what we intend to build. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
 ## 1. Introduction
 
-In traditional blockchains, block generation required enormous energy consumption, leading to high costs and significant environmental impact. C-Project explores a different approach: nodes designed to validate transactions and also generate renewable energy. By using low-power devices (such as Raspberry Pi or NVIDIA Jetson) directly connected to self-managed energy generators (solar panels, wind turbines, or hydroelectric systems), the nodes are intended to be autonomous and contribute to the network’s self-sustainability. The network is also intended to create its own internal economy to finance the maintenance, development, and future expansion of the entire ecosystem.
+In traditional blockchains, block generation required enormous energy consumption, leading to high costs and significant environmental impact. C-Project explores a different approach: open-source physical nodes that generate their own renewable energy and run a dedicated operating system, which makes each one a node of C-Project's own blockchain. By using low-power devices (such as Raspberry Pi or NVIDIA Jetson) directly connected to self-managed energy generators (solar panels, wind turbines, or hydroelectric systems), the nodes are intended to be autonomous and contribute to the network’s self-sustainability. The network is also intended to create its own internal economy to finance the maintenance, development, and future expansion of the entire ecosystem.
 
 ## 2. Node Architecture
 
