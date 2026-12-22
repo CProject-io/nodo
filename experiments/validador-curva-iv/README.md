@@ -12,6 +12,8 @@ El qué y el porqué están en [DISENO.md](DISENO.md). Acá está el cómo.
 | `capturar.py` | Guarda los barridos en la computadora |
 | `analizar.py` | Calibra, decide y grafica |
 | `simulacion.py` | Simulación previa, no hace falta para medir |
+| `SEGUNDA_SENAL.md` | Diseño del experimento 2: comparar con la luz real |
+| `simulacion_segunda_senal.py` | Simulación del experimento 2 |
 
 ## 1. Preparar la computadora
 
@@ -97,7 +99,7 @@ El firmware se ejecutó contra un modelo del sensor, el relé (con rebotes) y el
 
 El panel queda justo en el límite del criterio, que es 5 % de falsas sospechas. En una corrida anterior dio 3 %.
 
-**A4 es la trampa sin resolver.** Cuando se detecta, es por el capacitor de salida de la fuente, y el atacante puede quitarlo. Por eso hace falta la segunda señal del diseño.
+**A4 es la trampa sin resolver.** Cuando se detecta, es por el capacitor de salida de la fuente, y el atacante puede quitarlo. Por eso hace falta la [segunda señal](SEGUNDA_SENAL.md), que tampoco alcanza si el atacante copia la luz del lugar.
 
 ## 8. Limitaciones conocidas
 
