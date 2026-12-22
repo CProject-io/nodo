@@ -1,5 +1,7 @@
 # Evaluating Blockchain Frameworks for C-Project: Implementing Proof of Generation Consensus and Energy Data Storage
 
+> **Historical document.** This report assumes that Proof of Generation is the consensus mechanism. That is no longer the proposal: see [Proof of Generation](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md). The framework comparison needs to be reviewed with the new design.
+
 ## I. Executive Summary
 
 The primary objective of this report is to evaluate the suitability of various blockchain development frameworks for "C-Project," an initiative aimed at building a bespoke blockchain specifically designed for tracking energy generation and rewarding its producers through a novel consensus mechanism termed Proof of Generation (PoG). The fundamental requirements of the project include constant block production, comprehensive recording of all energy generation data, and an equitable and transparent reward distribution system.

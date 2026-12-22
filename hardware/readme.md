@@ -38,7 +38,7 @@ C-Project aims to create a fully self-sustaining blockchain infrastructure by ut
 ## 5. Auditing Devices Proposal
 
 - **Objective:**
-  - Develop dedicated hardware to measure the energy generated and validate the accuracy of the reported data, ensuring the integrity of the PoG consensus mechanism.
+  - Develop dedicated hardware to measure the energy generated and validate the accuracy of the reported data, to support the Proof of Generation (PoG) checks. PoG is no longer proposed as the consensus mechanism.
 
 - **Required Functionalities:**
   - **Accurate Measurement:** Utilize high-precision sensors to record energy production in real time.
