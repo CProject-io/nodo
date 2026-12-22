@@ -156,9 +156,9 @@ Para A4, la curva no alcanza. La segunda prueba compara la corriente del panel c
 
 Cuando pasa una nube, las dos señales tienen que bajar juntas. Una fuente fija no lo hace.
 
-En una red real, esa referencia sería **un nodo vecino que el atacante no controla**. Si controla los dos, o si copia la luz real en su fuente, la trampa vuelve a pasar. Esto aumenta el costo de mentir, pero no lo vuelve imposible.
+En una red real, esa referencia sería **un nodo vecino que el atacante no controla**, a unos 50 o 200 metros como máximo. Si controla los dos, o si copia la luz real en su fuente, la trampa vuelve a pasar. Esto aumenta el costo de mentir, pero no lo vuelve imposible.
 
-Se hace después de completar la sección 6, para saber cuánto aporta cada prueba por separado.
+Se hace después de completar la sección 6, para saber cuánto aporta cada prueba por separado. El diseño completo, con su simulación, está en [SEGUNDA_SENAL.md](SEGUNDA_SENAL.md).
 
 ## 8. Criterio de éxito
 
