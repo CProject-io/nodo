@@ -1,6 +1,6 @@
 # C-Project Nodes
 
-> **Status: design proposal.** No hardware or software has been built yet; this document describes what we intend to build. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+> **Status: design proposal.** No node hardware or node software has been built yet; this document describes what we intend to build. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
 ## 1. Introduction
 
@@ -31,15 +31,15 @@ The architecture of our nodes is built upon two fundamental pillars: hardware (e
 ### 2.2. Software and Functionalities
 
 - **Substrate-Based Node Client:**
-  - The software is planned as a fork of Substrate, customized to incorporate the **Proof of Generation (PoG)** consensus mechanism.
-  - Specific modules (pallets) are planned for energy auditing, reward distribution, and governance.
+  - The software is planned as a fork of Substrate, with an established consensus mechanism that has not been selected yet.
+  - Specific modules (pallets) are planned for verifiable services, energy records ([Proof of Generation](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md)), reward distribution, and governance.
 
 - **Consensus and Validation Mechanism:**
   - **Transaction Aggregation:** A node or a set of nodes can collect and validate transactions, integrating them into proposed blocks.
   - **Automatic Block Generation:** Blocks are automatically generated at discrete time intervals, ensuring a steady and predictable flow of blocks, independent of the transaction validation process.
   - **Reward Distribution:**  
-    - Rewards for nodes that aggregate transactions are determined by the amount of renewable energy they generate to keep their nodes operational.  
-    - This model directly links remuneration to renewable energy production and node sustainability.
+    - Nodes would be paid mainly for services the network can verify, such as storage, computation and guaranteed bandwidth.  
+    - Plausible renewable generation could add a small extra, with a cap per node. It gives no votes and no right to validate blocks.
 
 ## 3. Services and Scalability
 
@@ -68,4 +68,4 @@ The node architecture proposed by C-Project integrates renewable energy generati
 
 ---
 
-The next step is to test these ideas with a working prototype.
+The next step is to test these ideas with a working prototype. See the experiments (in Spanish): [solar panel validator](experiments/validador-curva-iv/README.md) and [cost of a fake node](experiments/economia-nodo-falso/README.md).
