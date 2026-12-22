@@ -8,7 +8,7 @@
 
 The owner of a node controls the meter and whatever is connected to it. They could plug in a mains power supply and report that energy as solar.
 
-A solar panel has a current-voltage (I-V) curve with a soft knee. An ordinary power supply does not. Our meter sweeps the whole curve in under a second and checks its shape.
+A solar panel has a current-voltage (I-V) curve with a soft knee. An ordinary power supply does not. Our meter sweeps almost the whole curve in about a quarter of a second in full sun and checks its shape.
 
 ## Simulation results
 
@@ -44,7 +44,7 @@ INA226 SDA/SCL -- ESP32 GPIO21/22      INA226 VCC -- 3.3 V      Relay IN -- ESP3
 ```
 
 1. **At rest (NC):** the capacitor discharges through 100 ohm and the open-circuit voltage is measured.
-2. **Sweep (NO):** the panel charges the capacitor, so the voltage rises from almost zero to open circuit and covers the whole curve. This takes about 0.16 s in full sun.
+2. **Sweep (NO):** the panel charges the capacitor, so the voltage rises from about 1.5 V (because of the series resistance) to open circuit and covers almost the whole curve. By calculation, this takes about 0.25 s in full sun and 1.3 s at 20 % sun.
 3. The analysis computes the fill factor and how far the curve is from a single-diode model.
 
 Each curve is marked *compatible*, *inconclusive* (shade steps or too little light) or *suspicious*.

@@ -12,7 +12,7 @@ La pregunta del experimento es:
 
 > ¿Un medidor barato puede reconocer un panel real por la forma en que responde cuando le cambiamos la carga?
 
-Un panel tiene una curva de corriente y voltaje (curva I-V) con un codo suave. Una fuente común no. El medidor recorre toda la curva en menos de un segundo y mira su forma.
+Un panel tiene una curva de corriente y voltaje (curva I-V) con un codo suave. Una fuente común no. El medidor recorre casi toda la curva en alrededor de un cuarto de segundo con sol pleno y mira su forma.
 
 **Fuera de alcance:** blockchain, tokens, firma de datos, medidor sellado y energía eólica.
 
@@ -111,12 +111,12 @@ Relé IN ── ESP32 GPIO26                DS18B20 ── ESP32 GPIO4
 
 **Cómo funciona**
 1. **Reposo (NC):** el capacitor se descarga por los 100 Ω. El panel queda abierto y se mide Voc.
-2. **Barrido (NA):** el panel carga el capacitor. El voltaje sube desde casi cero hasta Voc y recorre toda la curva.
+2. **Barrido (NA):** el panel carga el capacitor. El voltaje sube desde cerca de 1,5 V (por la resistencia en serie) hasta Voc y recorre casi toda la curva.
 3. Se guardan voltaje y corriente todo el tiempo.
 
 **Números**
-- Duración con sol pleno: 4700 µF × 21 V ÷ 0,6 A ≈ **0,16 s**. Con 20 % de sol, unos 0,8 s.
-- El INA226 convierte cada canal en unos 0,14 ms. Con la lectura por I²C, esperamos entre 0,3 y 0,6 ms por punto: **unos 250 puntos o más** con sol pleno.
+- Duración con sol pleno: unos **0,25 s**. Con 20 % de sol, unos 1,3 s. Es un cálculo con el modelo de un diodo, hasta que la corriente cae al 2 %. La cuenta simple (4700 µF × 21 V ÷ 0,6 A ≈ 0,16 s) da menos porque supone corriente constante, y la corriente baja cerca de Voc.
+- El INA226 convierte cada canal en unos 0,14 ms. Con la lectura por I²C, esperamos entre 0,3 y 0,6 ms por punto: **unos 400 puntos o más** con sol pleno.
 - La descarga tiene una constante de 0,47 s. Con 3 s alcanza; el pico en la resistencia es de unos 4,4 W y dura muy poco.
 - La resistencia de 2,2 Ω limita el golpe de corriente de la fuente en las trampas. No altera la curva, porque el voltaje se mide antes de ella.
 
