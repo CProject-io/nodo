@@ -1,5 +1,7 @@
 # ¿Cuánto gana un nodo falso?
 
+*[English version](README.en.md)*
+
 > **English summary:** simple cost model comparing honest and fake nodes. A fake node is always cheaper than a new honest one, so paying per reported kWh cannot fund honest nodes and deter fakes at the same time. With tamper-resistant meters, the safe cap is about USD 14–15 per node per year. With software-only identity, it is zero. These are estimates, not a promise of payment.
 
 **Estado:** cálculo con precios y estimaciones de diciembre de 2026. No hay red, token ni recompensas. **Nada de esto es una promesa de pago.**

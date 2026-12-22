@@ -1,5 +1,7 @@
 # ¿Quién pagaría por los servicios de la red?
 
+*[English version](README.en.md)*
+
 > **English summary:** desk research on which service a C-Project node could sell first. Generic storage and computation cannot fund a solar node. Remote monitoring of livestock water is the best candidate: local companies already publish prices for it. It only covers its costs with about 3 or more measured points per farm at current market prices. No farmer has been interviewed yet, and nothing has been built or sold.
 
 **Estado:** investigación de escritorio, diciembre de 2026. No hablamos con ningún productor. No hay equipos, clientes ni ventas. **Nada de esto es una promesa de ingresos.**
