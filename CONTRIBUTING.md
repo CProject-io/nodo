@@ -16,6 +16,7 @@ Start with the [experiments overview](experiments/README.md). The simulations ru
 | [**6. Check the cost model**](https://github.com/CProject-io/nodo/issues/13) | Local prices from your country | The [estimates](experiments/economia-nodo-falso/README.en.md) are replaced with sourced prices |
 | [**7. Question the blockchain**](https://github.com/CProject-io/nodo/issues/14) | Distributed systems experience | There is a reasoned comparison with a simpler shared ledger |
 | [**8. Translate the program output to English**](https://github.com/CProject-io/nodo/issues/15) | Basic Python | The four simulations print in English. Good first task |
+| **9. Run the network test on Linux or macOS** | Python | The [four-node test](experiments/red-minima/README.en.md) passes there, or its failure is described. Good first task |
 
 If you build the circuit, read the [safety notes](experiments/validador-curva-iv/README.en.md#safety) first.
 

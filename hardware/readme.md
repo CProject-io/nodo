@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-C-Project aims to create a fully self-sustaining blockchain infrastructure by utilizing physical nodes that not only act as network validators but also generate renewable energy. This document outlines the technical guidelines for designing and implementing these nodes, covering hardware selection and configuration, renewable energy generation systems, energy storage solutions, and the development of auditing devices to verify actual energy production.
+C-Project aims to create a network in which every member is a node. Each physical node relays messages for the others, takes part in a blockchain and runs on its own renewable energy. This document outlines the technical guidelines for designing and implementing these nodes, covering hardware selection and configuration, renewable energy generation systems, energy storage solutions, and the development of auditing devices to verify actual energy production.
 
 ## 2. Hardware Selection and Configuration
 
