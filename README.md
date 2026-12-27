@@ -4,7 +4,9 @@
 
 ## Start here
 
-We want to build open, solar-powered nodes that anyone can assemble and that sustain a shared network. Our first idea was to reward nodes for the energy they generate. We simulated it and found that **generation is easy to fake**, so we changed the design.
+We want to build a network in which every member is a node. Nodes connect directly to each other, in an ad hoc style, and run on their own renewable energy, so that the network is harder to censor or shut down. A blockchain is intended to operate over it.
+
+Two results so far, both on a computer: four virtual nodes [exchange encrypted messages and find another path](experiments/red-minima/README.en.md) when one goes down, and **reported energy is easy to fake**, so it cannot decide votes or rewards.
 
 - **[See the experiments and results](experiments/README.md).** You can run them in under two minutes, with no hardware.
 - **[Help us](CONTRIBUTING.md).** We need people who know electronics, solar energy, Python or distributed systems.
@@ -13,7 +15,7 @@ The rest of this page describes the proposed node.
 
 ## 1. Introduction
 
-In traditional blockchains, block generation required enormous energy consumption, leading to high costs and significant environmental impact. C-Project explores a different approach: open-source physical nodes that generate their own renewable energy and run a dedicated operating system, which makes each one a node of C-Project's own blockchain. By using low-power devices (such as Raspberry Pi or NVIDIA Jetson) directly connected to self-managed energy generators (solar panels, wind turbines, or hydroelectric systems), the nodes are intended to be autonomous and contribute to the network’s self-sustainability. The network is also intended to create its own internal economy to finance the maintenance, development, and future expansion of the entire ecosystem.
+In traditional blockchains, block generation required enormous energy consumption, leading to high costs and significant environmental impact. C-Project explores a different approach: open-source physical nodes that generate their own renewable energy and run a dedicated operating system, which makes each one a node of C-Project's own blockchain. By using low-power devices (such as Raspberry Pi or NVIDIA Jetson) directly connected to self-managed energy generators (solar panels, wind turbines, or hydroelectric systems), the nodes are intended to be autonomous. That autonomy is fundamental: a node that does not depend on the grid or on an internet provider is harder to censor or shut down. How the network would cover its costs is still an open question.
 
 ## 2. Node Architecture
 
@@ -41,19 +43,19 @@ The architecture of our nodes is built upon two fundamental pillars: hardware (e
 
 - **Substrate-Based Node Client:**
   - The software is planned as a fork of Substrate, with an established consensus mechanism that has not been selected yet.
-  - Specific modules (pallets) are planned for verifiable services, energy records ([Proof of Generation](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md)), reward distribution, and governance.
+  - Specific modules (pallets) are planned for the exchange of value between members, energy records ([Proof of Generation](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md)), and governance.
 
 - **Consensus and Validation Mechanism:**
   - **Transaction Aggregation:** A node or a set of nodes can collect and validate transactions, integrating them into proposed blocks.
   - **Automatic Block Generation:** Blocks are automatically generated at discrete time intervals, ensuring a steady and predictable flow of blocks, independent of the transaction validation process.
-  - **Reward Distribution:**  
-    - Nodes would be paid mainly for services the network can verify, such as storage, computation and guaranteed bandwidth.  
-    - Plausible renewable generation could add a small extra, with a cap per node. It gives no votes and no right to validate blocks.
+  - **Rewards (open question):**  
+    - Whether nodes are rewarded, and for what, has not been decided. Paid services are one possibility.  
+    - Reported generation gives no reward for now, no votes and no right to validate blocks.
 
 ## 3. Services and Scalability
 
 - **Storage and Computation:**  
-  Nodes are designed to scale by offering low-cost data storage services and the capability to perform computational tasks directly on the blockchain.
+  Nodes could also offer storage or computation. These are possible additions, not the purpose of the network.
 
 - **Secure Interconnection:**  
   Secure communication between nodes is ensured through protocols based on libp2p and other security standards.
@@ -73,7 +75,7 @@ The architecture of our nodes is built upon two fundamental pillars: hardware (e
 
 ## 4. Conclusion
 
-The node architecture proposed by C-Project integrates renewable energy generation with transaction validation and automatic block creation. The goal is an internal economy that finances maintenance and development, with possible future expansion into storage, computation, and interconnection.
+The proposed node relays messages for the other members, runs on its own renewable energy and takes part in a blockchain that operates over the network. The goal is communication and exchange of value that are harder to censor or shut down.
 
 ---
 
