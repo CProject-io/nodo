@@ -12,6 +12,7 @@ C-Project wants open, solar-powered nodes that sustain a shared network. One ear
 | Does comparing it with nearby sunlight fix that? | Only partly. It needs an independent light sensor within about 50 to 200 m, and it fails if the attacker copies the local light in real time. | [English](validador-curva-iv/SECOND_SIGNAL.en.md) · [Spanish](validador-curva-iv/SEGUNDA_SENAL.md) |
 | Can a reward cap make faking pointless? | Not while also paying for a new honest node. We estimate about USD 89 a year for an honest node and USD 20 for a fake one. | [English](economia-nodo-falso/README.en.md) · [Spanish](economia-nodo-falso/README.md) |
 | What could a node sell instead? | Remote monitoring of livestock water is our best candidate, with thin margins and existing competitors. | [English](demanda-servicios/README.en.md) · [Spanish](demanda-servicios/README.md) |
+| Can nodes keep talking when one of them goes down? | Yes, with four virtual nodes on one computer: messages stay encrypted and switch to another relay in 3 to 5 seconds. No radios yet. | [English](red-minima/README.en.md) · [Spanish](red-minima/README.md) |
 
 **What changed because of this:** generated energy no longer decides who validates blocks or who votes. Nodes would be paid mainly for services that the network can verify. See [Proof of Generation](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md).
 
@@ -39,6 +40,13 @@ The first two take about half a minute each. The programs print in Spanish:
 | copia la luz, 1 s tarde | copies the light, 1 s late |
 | nodo honesto / falso | honest / fake node |
 | gana en | is profitable in |
+
+The network test is separate because it installs [Reticulum](https://github.com/markqvist/Reticulum), which has [its own license](red-minima/README.en.md#reticulums-license):
+
+```bash
+pip install -r red-minima/requirements.txt
+python red-minima/red_minima.py
+```
 
 ## How we worked
 
